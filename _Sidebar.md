@@ -1,0 +1,22 @@
+- [@test-owner](https://github.com/orgs/hayat01sh1da/teams/test-owner)
+  - [[Owned Wiki]]
+  - [[Owner記名ありページ]]
+- Ownerチームが不明だが必要なページ群
+  - [[Ownerチームが不明だが必要なページ]]
+- Ownerチーム・要or不要が不明なページ群
+  - [[Ownerチーム・要or不要が不明なページ]]
+- Unknown Owner nor Necessity
+  - [[Unknown Owner nor Necessity Wiki]]
+- Unowned but Necessary
+  - [[Unowned but Necessary Wiki]]
+- Unowned
+  - [[Categorised Wiki]]
+  - [[Category記載ありページ]]
+  - [[Category記載なしページ1]]
+  - [[Category記載なしページ2]]
+  - [[Owner記名なしページ1]]
+  - [[Owner記名なしページ2]]
+  - [[Uncategorised Wiki 1]]
+  - [[Uncategorised Wiki 2]]
+  - [[Unowned Wiki 1]]
+  - [[Unowned Wiki 2]]
