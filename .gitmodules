@@ -1,0 +1,3 @@
+[submodule "spreen-wiki"]
+	path = spreen-wiki
+	url = git@github.com:hayat01sh1da/spreen-wiki.git
